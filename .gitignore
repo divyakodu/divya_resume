@@ -1,0 +1,15 @@
+# Preview builds from the tailor-resume skill -- not published, regenerate anytime.
+# Root-anchored: unanchored "tailored/" would also match data/tailored/,
+# which holds real tracked JSON source files, not build output.
+/tailored/
+.DS_Store
+
+# Word lock files
+**/~$*.docx
+
+# Original source resumes contain DOB and home address as visible text.
+# Kept locally for reference (already fully extracted into data/resume.json
+# and reference/Divya_Kodukula_Photo.png) but never committed to this public repo.
+reference/Divya_Kodukula_Dev_Ops.docx
+reference/Divya_Kodukula_Dev_Ops.pdf
+reference/Divya_Kodukula_Program_Manager.pdf

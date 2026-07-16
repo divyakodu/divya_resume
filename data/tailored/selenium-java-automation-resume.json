@@ -1,0 +1,107 @@
+{
+  "profile": {
+    "name": "Divya Kodukula",
+    "photo": "assets/photo.jpg",
+    "headline": "QA Automation Engineer | Selenium (Java) | API & Database Test Automation",
+    "titleVariants": {
+      "default": "QA Automation Engineer | Selenium (Java) | API & Database Test Automation",
+      "devops": "Technical Lead, HCL Tech",
+      "programManager": "Program Manager, HCL Tech"
+    },
+    "location": { "city": "Bengaluru", "country": "India" },
+    "contact": {
+      "email": "divyakodukula1991@gmail.com",
+      "phone": "+91 8095014314",
+      "linkedin": "https://www.linkedin.com/in/divya-kodukula-5b7a4584",
+      "github": "https://github.com/divyakodu"
+    }
+  },
+  "totalExperienceYears": 8.6,
+  "industryExperience": ["Consulting"],
+  "summary": [
+    "Automation Test Engineer: 8.6 years automating UI, API, and backend/database testing across Selenium (Java & Python), Robot Framework, and Karate, with hands-on Java-based automation using TestNG, JUnit, and Rest Assured.",
+    "API & CI/CD Testing: Automated 60+ APIs across 4 functional areas. Built and maintained test frameworks integrated into Jenkins CI/CD pipelines using Maven, following TDD practices.",
+    "Database & Backend Testing: Validated data integrity and reporting pipelines using SQL against SAP HANA, BigQuery, and other relational/NoSQL systems as part of backend test coverage.",
+    "Version Control & Collaboration: Strong Git/GitHub-based source control and branch management practices, delivering builds within Agile/Kanban teams.",
+    "Technical Leadership: Proven track record leading and mentoring automation teams of 5, driving delivery discipline as Scrum Master/Technical Lead."
+  ],
+  "skills": {
+    "Automation & Testing": ["Selenium (Java & Python)", "TestNG", "JUnit", "Rest Assured (API Automation)", "Robot Framework", "Karate Framework", "UI Testing", "API Testing"],
+    "Programming": ["Java", "Python", "SQL", "Windows, PowerShell, Linux Scripting"],
+    "CI/CD & Version Control": ["Jenkins", "Maven", "Git", "GitHub", "CI/CD Pipelines"],
+    "Data Warehousing & NoSQL": ["SAP Hana", "BigQuery", "MongoDB", "Postgres", "Neo4j"],
+    "GenAI & Agentic AI": ["LLM and AI", "Google ADK (Agent Development Kit)", "GPT", "Gemini", "FastAPI", "Streamlit", "Copilot Studio"],
+    "Cloud": ["AWS", "Azure"],
+    "Program Strategy & Tools": ["Jira Align", "Jira", "Planview", "Program Strategy & Roadmap Planning"],
+    "Governance & Reporting": ["Reporting & Data Visualization"],
+    "Leadership": ["Team Leadership & Management", "Budget Oversight & Financial Planning", "Coaching & Career Development", "Partnership & Stakeholder Management", "Executive Presentation"]
+  },
+  "experience": [
+    {
+      "company": "HCLTech - Dell",
+      "titleVariants": {
+        "default": "Technical SME & Scrum Lead",
+        "devops": "Technical SME & Scrum Lead",
+        "programManager": "Program Manager, Scrum Lead & Technical SME"
+      },
+      "start": "Sep 2024",
+      "end": "Present",
+      "bullets": [
+        "Utilized Java, TestNG, JUnit, and Rest Assured for API test automation on select Dell engagements, integrating test suites into Jenkins CI/CD pipelines with Maven for build and dependency management.",
+        "Specialized in Atlassian backend monitoring, Jira frontend administration, and automation, providing strong technical experience in delivering builds, source control and branch management.",
+        "Lead and mentor a team of 5 members, fostering collaboration and alignment with organizational goals while driving programs to successful landing.",
+        "Explored and integrated Generative AI capabilities to enhance automation and testing efficiency, developing internal applications and Proof-of-Concepts (POCs) for productivity tools using Streamlit, FastAPI, and Milvus."
+      ]
+    },
+    {
+      "company": "UST Global - Dell",
+      "titleVariants": {
+        "default": "Test Automation Lead & Technical SME",
+        "devops": "Test Automation Lead & Technical SME",
+        "programManager": "Test Automation Lead"
+      },
+      "start": "Sep 2022",
+      "end": "Sep 2024",
+      "bullets": [
+        "Spearheaded and executed comprehensive testing efforts across 4 functional areas and over 60 APIs, developing UT and functional test plans for complex applications and executing end-to-end use cases.",
+        "Developed custom testing frameworks using Python for specialized test cases and various automations in Linux and Windows environments.",
+        "Practiced TDD methodologies, CI/CD framework, and Agile/DevOps methodologies, utilizing automation tools like Selenium, Robot Framework, and Karate Framework.",
+        "Explored and integrated GenAI capabilities to enhance automation beyond traditional database-related tech stacks.",
+        "Assumed dual role of Scrum Master and Technical Lead, guiding and leading a team of 5 members, driving project execution through strong ownership and accountability in an Agile/Kanban development environment."
+      ]
+    },
+    {
+      "company": "Trueblue, Accenture",
+      "titleVariants": {
+        "default": "Test Engineer",
+        "devops": "Test Engineer",
+        "programManager": "Test Engineer"
+      },
+      "start": "Jan 2014",
+      "end": "Sep 2022",
+      "dateNote": "Jan 2014 - Jan 2017, May 2021 - Sep 2022 — career break Jan 2017 - Apr 2021",
+      "bullets": [
+        "Performed UI, backend, and database testing using automation tools: Selenium, Robot Framework, Karate Framework.",
+        "Developed monitoring dashboard using BigQuery and Looker. Utilized SAP HANA for reporting and testing purposes.",
+        "Developed and executed test plans and test cases to ensure comprehensive test coverage.",
+        "Collaborated with development teams to identify and resolve software defects, improving overall product quality."
+      ]
+    }
+  ],
+  "education": [
+    { "degree": "B.Tech, Information Technology", "institution": "JNTUK, Kakinada", "detail": "7.2 CGPA", "year": "2013" }
+  ],
+  "courses": [
+    "Program Management (LinkedIn)",
+    "Agentic AI (Coursera)",
+    "AI in Program Management (LinkedIn)"
+  ],
+  "awards": [
+    "HCLTech - Excellence Award (2024)"
+  ],
+  "links": {
+    "repoUrl": "https://github.com/divyakodu/divya_resume",
+    "sitePagesUrl": "https://divyakodu.github.io",
+    "_comment": "repoUrl is the source project repo (this content/build project). sitePagesUrl is where the built site/ is published via GitHub Pages (repo divyakodu/divyakodu.github.io)."
+  }
+}
