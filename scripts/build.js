@@ -96,6 +96,7 @@ const contactLine = [
   contact.email ? `<a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>` : null,
   contact.phone ? esc(contact.phone) : null,
   `${esc(resume.profile.location.city)}, ${esc(resume.profile.location.country)}`,
+  contact.sapId ? `SAP ID: ${esc(contact.sapId)}` : null,
 ]
   .filter(Boolean)
   .join(" | ");
@@ -128,13 +129,13 @@ const html = `<!doctype html>
   body {
     font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     color: var(--text);
-    line-height: 1.45;
+    line-height: 1.4;
     font-size: 13.5px;
   }
   .page {
     max-width: 840px;
     margin: 0 auto;
-    padding: 36px 40px 60px;
+    padding: 36px 40px 30px;
   }
   .toolbar {
     max-width: 840px;
@@ -210,17 +211,17 @@ const html = `<!doctype html>
     letter-spacing: 0.18em;
     border-bottom: 1px solid var(--rule);
     padding-bottom: 4px;
-    margin: 26px 0 10px;
+    margin: 20px 0 8px;
   }
   h2.section-title:first-of-type { margin-top: 24px; }
 
   ul { margin: 0; padding-left: 18px; }
-  li { margin-bottom: 6px; }
+  li { margin-bottom: 5px; }
 
   .skills-row {
     display: flex;
     gap: 16px;
-    padding: 4px 0;
+    padding: 3px 0;
     border-bottom: 1px solid #f0f0f0;
   }
   .skills-row:last-child { border-bottom: none; }
@@ -235,7 +236,7 @@ const html = `<!doctype html>
     font-size: 12.5px;
   }
 
-  .job { margin-bottom: 16px; }
+  .job { margin-bottom: 12px; }
   .job-header {
     display: flex;
     justify-content: space-between;

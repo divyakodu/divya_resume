@@ -284,6 +284,8 @@ def build(data_path, out_path):
     loc = profile.get("location", {})
     if loc:
         contact_parts.append(f"{loc.get('city', '')}, {loc.get('country', '')}")
+    if contact.get("sapId"):
+        contact_parts.append(f"SAP ID: {contact['sapId']}")
 
     contact_p = text_cell.add_paragraph()
     contact_p.paragraph_format.space_after = Pt(1)

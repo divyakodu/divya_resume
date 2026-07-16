@@ -13,3 +13,13 @@
 reference/Divya_Kodukula_Dev_Ops.docx
 reference/Divya_Kodukula_Dev_Ops.pdf
 reference/Divya_Kodukula_Program_Manager.pdf
+
+# HCL-internal resume variants: SAP ID, corporate email, and internal-role
+# targeting -- must never land in the public repo. Whole folder ignored
+# wholesale (not by filename pattern) so nothing inside it can slip through.
+/hcl-internal/
+
+# The skill itself (references an internal Excel of role requirements) --
+# stays local-only. Skill discovery is filesystem-based, not git-based, so
+# this doesn't affect Claude Code's ability to use it here.
+/.claude/skills/hcl-internal-resume/
