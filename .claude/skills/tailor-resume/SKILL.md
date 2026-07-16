@@ -55,6 +55,13 @@ and Program Management.
    - Never add a `profile.private` block or any DOB/home-address field back
      in — those were deliberately removed project-wide since this repo is
      public.
+   - Never use `divya.kodukula@hcltech.com` or a `contact.sapId` field here
+     — those belong only to the separate, gitignored HCL-internal resume
+     workflow (see the `hcl-internal-resume` skill if present). This
+     public-facing content always uses her personal gmail and no SAP ID.
+     `scripts/build.js` and `scripts/build_docx.py` will actually refuse to
+     build if they detect HCL-internal contact info outside `hcl-internal/`
+     — that's a hard guardrail, not just this note.
 4. **Build a preview, not the live site**: run
    ```
    node scripts/build.js data/tailored/<slug>-resume.json tailored/<slug>

@@ -22,6 +22,23 @@ const siteDir = path.resolve(ROOT, process.argv[3] || "site");
 
 const resume = JSON.parse(fs.readFileSync(dataPath, "utf8"));
 
+// Safety guardrail: resume data tagged as HCL-internal (SAP ID present, or
+// a @hcltech.com email) may only ever be built into hcl-internal/. This is
+// a hard technical block, not just a documentation rule, so a future
+// session can't accidentally publish it by pointing the build at site/ or
+// tailored/ even if it forgets the hcl-internal-resume skill's instructions.
+const internalContact = resume.profile && resume.profile.contact ? resume.profile.contact : {};
+const isHclInternal = Boolean(internalContact.sapId) || /@hcltech\.com$/i.test(internalContact.email || "");
+const hclInternalRoot = path.join(ROOT, "hcl-internal") + path.sep;
+if (isHclInternal && !(siteDir + path.sep).startsWith(hclInternalRoot)) {
+  console.error(
+    `Refusing to build: ${path.relative(ROOT, dataPath)} contains an internal SAP ID or @hcltech.com email, ` +
+    `but the output dir (${path.relative(ROOT, siteDir)}) is outside hcl-internal/. ` +
+    `HCL-internal resume data may only be built into hcl-internal/.`
+  );
+  process.exit(1);
+}
+
 function esc(str) {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -129,8 +146,8 @@ const html = `<!doctype html>
   body {
     font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     color: var(--text);
-    line-height: 1.4;
-    font-size: 13.5px;
+    line-height: 1.35;
+    font-size: 12.5px;
   }
   .page {
     max-width: 840px;

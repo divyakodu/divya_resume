@@ -204,6 +204,21 @@ def build(data_path, out_path):
     profile = resume["profile"]
     contact = profile["contact"]
 
+    # Safety guardrail: HCL-internal-tagged data (SAP ID or @hcltech.com
+    # email) may only be built into hcl-internal/. Hard technical block,
+    # not just a documentation rule -- mirrors the same check in build.js
+    # in case this script is ever invoked directly.
+    is_hcl_internal = bool(contact.get("sapId")) or str(contact.get("email", "")).lower().endswith("@hcltech.com")
+    project_root = Path(__file__).resolve().parent.parent
+    hcl_internal_root = project_root / "hcl-internal"
+    out_resolved = Path(out_path).resolve()
+    if is_hcl_internal and hcl_internal_root not in out_resolved.parents and out_resolved != hcl_internal_root:
+        raise SystemExit(
+            f"Refusing to build: {data_path} contains an internal SAP ID or @hcltech.com email, "
+            f"but the output path ({out_path}) is outside hcl-internal/. "
+            "HCL-internal resume data may only be built into hcl-internal/."
+        )
+
     doc = Document()
 
     # Explicit page background -- guards against viewers (e.g. Word Dark
